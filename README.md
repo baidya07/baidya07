@@ -4,11 +4,11 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Flutter Developer
 -----------------
 
-I have worked as a Flutter Developer for the past 2 years and I am currently pursuing my Master's Degree in Computer Science in Monroe University, New York.
+I have worked as a Flutter Developer for the past 2 years and I am currently pursuing my Master's Degree in Web and Application Development in Touro University, New York.
 
 * 🌍  I'm based in New York City
 * ✉️  You can contact me at [bibekbaidya12@gmail.com](mailto:bibekbaidya12@gmail.com)
-* 🧠  I'm learning Kotlin Programming Language
+* 🧠  I'm learning Kotlin/iOS Programming Language
 * 🤝  I'm open to collaborating on any small scale projects to big projects.
 * ⚡  Other than coding, I am interested in playing basketball and like to travel a lot.
 
